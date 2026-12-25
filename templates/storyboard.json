@@ -1,0 +1,15 @@
+{
+ "song": {"title":"","file":"","duration_s":0,"rights":"original|licensed|user-owned","language":"hi","bpm":0},
+ "mode": "batch2-inworld | batch1-overlay",
+ "couple": {"boy":"kurta colour, hair, glasses?","girl":"saree colour, bindi, dupatta","lock":"same face/dress all scenes"},
+ "world_arc": "day->sunset->night->dawn (state per scene)",
+ "scenes": [
+  {"n":1,"start":0.0,"end":4.0,"lyric_line":"","hero_word":"","literal_object":"word meaning as prop/set",
+   "set_recipe":"swing|moon-rooftop|cage|clock|stage|bazaar|sea|planet|...",
+   "camera_preset":"push-in|orbit|crane|top-down|fly-through-letter|whip-pan|spiral|low-angle|tracking|close-up",
+   "camera_angle_deg":"eye|low -20|high 45|top 90","pose":"stand|sit swing|walk|hug|dance|reach",
+   "expression":"smile|sad|closed|wink|teeth|surprised","particles":"petals|rain|fireflies|sparkles|confetti|leaves|stars",
+   "palette_hex":["#101030","#f0c080"],"typography":"in-world voxel extrude depth3, placement arch/ground/wall/cage-bars, colour, word pop on sung word",
+   "transition_in":"whip|fly-through|morph|hard-cut|flash","sfx":"pop|chime|none"}
+ ]
+}

@@ -1,0 +1,4 @@
+# Measured scene stats (9 refs, 2fps, 528.4s total, all 720x1280 30fps)
+Batch1 overlay: v1 57.2s ~26 shots avg2.2s; v2 48.3 ~20/2.4; v3 41.5 ~18/2.3; v4 50.0 ~18/2.8. Inserts ~1s, holds 4-5s, hard cut, top-third pixel Devanagari, particles do transitions, opening motif returns at close, separation->reunion staging, expression = face texture swap.
+Batch2 in-world: v5 66.1 15 scenes/4.4s; v6 80.5 21/3.8; v7 67.1 17/3.9; v8 61.1 16/3.8; v9 56.4 16/3.5; total 331.2s 85 scenes avg3.9s. Longest emotional close two-shots, fastest 0.5-1.5s top-down inserts. Loop bookends first=last set. Typography placement: architecture, ground/floor/road/water top-down, signboard/curtain, sky, prop (bangle/balloon/moon/heart/palm), speech-bubble field. Literal-object word = set.
+Full private scene tables with timestamps live in local skill references/scene-tables.md (reference study, not redistributed).

@@ -1,24 +1,23 @@
 ---
 name: voxel-song-reels
-description: Make original chibi voxel (blocky) Hindi/Nepali song reels like the measured Sahiba-style references — same couple, one lyric line per scene, 3D voxel Devanagari words inside world (batch2) / top pixel lyrics (batch1), slow camera, particles. Use when user says voxel song, minecraft style song video, blocky couple reel, Sahiba style. Style only, never copy reference frames/characters/songs; no Mojang assets.
+description: Make original voxel (blocky) Hindi/Nepali song reels from ANY supplied song, measured from 9 reference videos frame-by-frame — same couple, one lyric line per scene, 3D voxel Devanagari words inside the world (batch2 default) or top pixel lyrics (batch1), literal lyric sets, slow camera, particles, day-night arc. Use when user gives a song and says voxel/minecraft-style/blocky couple/Sahiba-style song video, or gives this skill with a song. Style only; never copy reference frames/characters/songs; no Mojang assets.
 ---
-# Voxel Song Reels
-Loop: STUDY reference frame-by-frame → MEASURE → BUILD scene-per-lyric → QA gates. Read references/ before building.
-## Anti-hallucination rules (hard)
-1. Measure reference first: extract 1fps frames + contact sheet, duration/res/fps, scene cuts, lyric timing. Never invent camera/colour/lyric placement from memory.
-2. Same couple whole video: identical face, dress colours, hair, bindi, dupatta. Reject drift.
-3. One lyric line = one scene (3-5s), hard cut on lyric change. No dialogue, no bottom captions.
-4. Lyrics: huge Devanagari pixel font, top third, 1-3 words, glow, colour per scene, word appears with sung word (whisper timing).
-5. Camera slow push/orbit/crane/top-down/low-angle only. No shake, smooth ease, DOF.
-6. Particles mandatory every scene (petals/rain/sparkles/fireflies/leaves).
-7. Procedural code-drawn pixel textures only. No Mojang textures/characters/logo, no "Minecraft" branding.
-8. Original/licensed song only. Never reuse reference audio.
-9. Literal lyric illustration: scene shows what line says.
-10. QA gates in references/qa-gates.md; any fail = NOT DONE, fix, re-measure.
-## Build order
-Character sheet → 6 sets → camera presets → particles → lyric layer → bloom → render 720x1280, upscale 1080x1920. Engines: fahniazz/shorts-studio-skills (MIT, closest) or custom three.js/Remotion or Blender Eevee. See references/style-dna.md.
-
-## Batch2 rules (5 refs, STUDY2)
-11. Words are 3D voxel architecture in-world, extruded, shadowed; camera flies through letters. Flat overlay fails batch2.
-12. One continuous morphing world; whip-pan/zoom-through/spiral transitions, not hard-cut slideshow.
-13. Day-night arc + expression close-ups + literal lyric object (cage/clock/curtain/planet).
+# Voxel Song Reels — song in, reel out
+Read references/ before building: style-dna, production-pipeline, character-sheet, camera-angles, lyric-typography, scene-recipes (24 sets), particles-palettes, qa-gates, scene-tables (measured v1-v9).
+## Loop (never skip)
+1. INTAKE templates/song-intake.md — audio+rights (original/user-owned/licensed only), exact lyrics, mode, couple lock, mood.
+2. TIME scripts/lyric_timing.py — whisper word timings; lyrics text is truth; manual timing if whisper unavailable, never guess.
+3. STORYBOARD templates/storyboard.json — one scene per lyric line, hero word -> literal object, set recipe, camera preset, pose/expression, particles, palette hex, type placement, transition. Show/approve before build.
+4. BUILD character rig + sets + voxel words (scripts/voxelize_text.py) + particles + camera paths. Render route in production-pipeline.md (three.js/Remotion default).
+5. QA references/qa-gates.md + scripts/qa_check.py + 1fps contact sheet. Any gate fail = NOT DONE, fix, re-measure.
+## Anti-hallucination hard rules
+1. Reference claims only from measured frames: scripts/analyze_reference.py (2fps frames, palette, cuts) + visual scene tables. Uncertain = marked unclear, never invented.
+2. Same couple whole video — face, dress colours, hair, bindi, dupatta locked; drift = rebuild.
+3. One lyric line = one scene/beat (batch1 measured shot avg 2.2-2.8s hard cut; batch2 morphing world, long close holds + fast inserts, whip/fly-through).
+4. Batch2 words are extruded 3D voxel architecture in-world, pop on sung word ±0.25s, camera flies through; flat overlay = fail. Batch1 huge pixel Devanagari top-third. Never bottom captions.
+5. Literal lyric illustration: word meaning becomes prop/set (cage/clock/curtain/planet/crowd).
+6. Camera presets only (push/orbit/crane/top-down/low/fly-through/whip/spiral/tracking/close-up), smooth, no shake, micro-move always.
+7. Particles every scene; bloom only moon/lights/words; palette per recipe hex.
+8. Procedural code-drawn textures, original couple; no Mojang textures/characters/logo, no "Minecraft" branding, no reference frames/song reuse.
+9. Day-night arc + expression close-up at emotional peak (batch2).
+10. Deliver 1080x1920 30fps, -14 LUFS, contact sheet QA'd.
